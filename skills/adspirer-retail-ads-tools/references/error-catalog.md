@@ -8,3 +8,6 @@
 - Missing warehouse data: state the gap and freshness; do not fabricate zeros or repeatedly poll.
 - Uncertain write: inspect existing resources and returned IDs before any retry.
 - Asset review: uploaded is not approved; inspect moderation state before claiming readiness.
+- An error this catalog does not explain, or one that keeps coming back: tell the user what failed
+  with the exact error text and offer to report it with report_issue_to_adspirer. File only once
+  the user agrees, then give them the ADS-... reference; my_adspirer_issues shows its status.

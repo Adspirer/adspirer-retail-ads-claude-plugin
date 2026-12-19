@@ -19,6 +19,7 @@ Load adspirer-retail-ads-tools before any call. Read relevant authorized BRAND.m
 | Performance review | adspirer-retail-ads-performance |
 | Waste, bids and budgets | adspirer-retail-ads-optimization |
 | Product questions | adspirer-retail-ads-product-help |
+| Report a problem or idea to Adspirer, or check a report | adspirer-retail-ads-tools (report_issue_to_adspirer, my_adspirer_issues) |
 
 Use only the requested Retail connection; never duplicate writes through another installed plugin.
 Separate evidence, hypotheses and forecasts. Explain tradeoffs without promising growth or profit.
